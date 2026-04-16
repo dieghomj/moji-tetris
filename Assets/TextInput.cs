@@ -17,6 +17,16 @@ public class TextInput : MonoBehaviour
 
     public char GetWrongLetter() => m_wrongLetter; // The last wrong letter typed
 
+    public string GetRemainingUntypedText()
+    {
+        if (string.IsNullOrEmpty(m_Text) || m_Position >= m_Text.Length)
+        {
+            return string.Empty;
+        }
+
+        return m_Text.Substring(m_Position);
+    }
+
     public string targetWord            // The target word to be typed
     {
         get => m_Text;
