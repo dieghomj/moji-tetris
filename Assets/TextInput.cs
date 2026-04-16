@@ -40,9 +40,9 @@ public class TextInput : MonoBehaviour
 
     private char m_CurrLetter => targetWord[m_Position];    // Current character to be typed
     private int m_Position = 0;                             // Current position in the target word
-    
+
     private string m_Text = "hello";                        // The target word to be typed
-    
+
     private Keyboard keyboard;                              // Reference to the keyboard
     private TMP_Text textComponent;                         // Reference to the TextMeshPro component
     private bool m_isCompleted = false;                             // Whether the target word has been completely typed
@@ -102,7 +102,7 @@ public class TextInput : MonoBehaviour
 
     private void CheckCharacter(char character)
     {
-    
+
 
     }
 
